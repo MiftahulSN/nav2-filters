@@ -1,0 +1,9 @@
+<library path="guidance_filter">
+  <class type="guidance_filter::GuidanceFilter"
+         base_class_type="nav2_costmap_2d::Layer">
+    <description>
+      Raises cost around guidance zones to make the global planner
+      prefer guidance paths without blocking alternatives.
+    </description>
+  </class>
+</library>

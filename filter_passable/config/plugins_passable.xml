@@ -1,0 +1,9 @@
+<library path="passable_filter">
+  <class type="passable_filter::PassableFilter"
+         base_class_type="nav2_costmap_2d::Layer">
+    <description>
+      Clears all costmap cost in designated passable zones, overriding
+      static obstacles and dynamic laser scan detections.
+    </description>
+  </class>
+</library>
